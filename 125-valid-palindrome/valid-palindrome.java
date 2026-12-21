@@ -4,7 +4,7 @@ class Solution {
         return recurr(s, 0, s.length()-1);
     }
     public static boolean recurr(String s, int l, int r){
-        if(l>r) return true;
+        if(s == null) return false;
 
 
         while(l < r){
